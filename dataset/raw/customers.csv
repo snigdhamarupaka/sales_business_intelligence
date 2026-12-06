@@ -1,0 +1,501 @@
+customer_id,customer_name,segment,region_id,signup_date
+1,Taylor Foster 001,Corporate,2,2022-11-27
+2,Skyler Diaz 002,Consumer,4,2022-06-16
+3,Jordan Bailey 003,Consumer,2,2020-09-12
+4,Skyler Reed 004,Consumer,2,2020-11-07
+5,Taylor Foster 005,Consumer,4,2022-12-18
+6,Avery Ross 006,Small Business,4,2021-07-30
+7,Casey Foster 007,Small Business,3,2024-10-03
+8,Quinn Reed 008,Corporate,5,2024-11-16
+9,Taylor Murphy 009,Consumer,3,2020-01-05
+10,Morgan Gray 010,Consumer,3,2023-12-14
+11,Skyler Kim 011,Consumer,1,2019-04-17
+12,Jordan Foster 012,Consumer,3,2024-04-02
+13,Morgan Ward 013,Consumer,1,2020-08-03
+14,Jordan Brooks 014,Corporate,1,2023-12-19
+15,Parker Patel 015,Consumer,4,2022-10-14
+16,Hayden Brooks 016,Small Business,3,2023-03-13
+17,Quinn Bennett 017,Consumer,3,2023-10-11
+18,Rowan Diaz 018,Corporate,5,2020-07-28
+19,Morgan Rivera 019,Consumer,3,2019-01-11
+20,Jordan Coleman 020,Consumer,3,2024-09-08
+21,Alex Coleman 021,Consumer,4,2023-03-03
+22,Jamie Reed 022,Consumer,3,2023-01-08
+23,Hayden Bailey 023,Corporate,1,2020-09-22
+24,Rowan Rivera 024,Consumer,3,2024-05-22
+25,Rowan Murphy 025,Consumer,1,2023-01-21
+26,Taylor Brooks 026,Consumer,1,2021-12-31
+27,Casey Murphy 027,Small Business,4,2019-08-13
+28,Riley Brooks 028,Consumer,2,2021-02-23
+29,Hayden Bailey 029,Consumer,2,2021-09-18
+30,Alex Bennett 030,Consumer,5,2024-08-04
+31,Jordan Kim 031,Corporate,4,2022-12-29
+32,Reese Reed 032,Corporate,5,2024-10-13
+33,Taylor Foster 033,Small Business,4,2023-01-04
+34,Morgan Brooks 034,Consumer,3,2020-04-08
+35,Morgan Reed 035,Consumer,3,2021-06-01
+36,Taylor Price 036,Small Business,2,2022-07-11
+37,Skyler Rivera 037,Consumer,2,2020-09-16
+38,Morgan Rivera 038,Small Business,4,2021-05-04
+39,Parker Reed 039,Consumer,5,2021-08-02
+40,Avery Murphy 040,Consumer,4,2021-04-28
+41,Jordan Kim 041,Small Business,5,2024-08-24
+42,Jordan Rivera 042,Consumer,4,2019-10-09
+43,Casey Reed 043,Consumer,3,2024-09-09
+44,Hayden Murphy 044,Consumer,5,2019-10-17
+45,Skyler Diaz 045,Consumer,4,2020-10-12
+46,Cameron Reed 046,Consumer,4,2020-06-19
+47,Reese Brooks 047,Small Business,1,2023-06-08
+48,Quinn Rivera 048,Corporate,3,2020-08-30
+49,Alex Coleman 049,Consumer,4,2022-10-10
+50,Hayden Foster 050,Consumer,4,2022-12-10
+51,Hayden Bailey 051,Corporate,2,2020-02-28
+52,Taylor Carter 052,Consumer,2,2019-01-03
+53,Taylor Reed 053,Consumer,3,2021-08-07
+54,Morgan Gray 054,Consumer,3,2024-03-05
+55,Cameron Carter 055,Consumer,4,2020-04-19
+56,Morgan Rivera 056,Small Business,3,2021-12-02
+57,Taylor Bennett 057,Consumer,3,2019-11-08
+58,Morgan Kim 058,Small Business,1,2022-09-19
+59,Jamie Diaz 059,Corporate,2,2019-03-18
+60,Morgan Price 060,Corporate,4,2019-05-31
+61,Casey Patel 061,Corporate,3,2023-01-14
+62,Riley Ross 062,Consumer,2,2022-05-25
+63,Riley Brooks 063,Small Business,4,2024-04-03
+64,Reese Murphy 064,Small Business,1,2021-08-07
+65,Alex Murphy 065,Small Business,5,2021-06-23
+66,Quinn Ross 066,Consumer,1,2021-01-07
+67,Hayden Reed 067,Small Business,4,2022-03-30
+68,Rowan Gray 068,Small Business,1,2024-11-09
+69,Hayden Ross 069,Consumer,5,2023-03-25
+70,Hayden Gray 070,Corporate,4,2024-02-04
+71,Reese Coleman 071,Corporate,3,2021-03-03
+72,Casey Murphy 072,Corporate,2,2021-02-06
+73,Jamie Coleman 073,Consumer,1,2023-09-24
+74,Hayden Reed 074,Corporate,3,2022-03-09
+75,Alex Reed 075,Corporate,1,2024-03-10
+76,Alex Foster 076,Small Business,1,2024-07-26
+77,Casey Diaz 077,Consumer,2,2021-03-14
+78,Quinn Kim 078,Consumer,5,2019-10-04
+79,Cameron Bailey 079,Consumer,3,2019-09-03
+80,Jordan Patel 080,Consumer,4,2023-02-19
+81,Skyler Foster 081,Corporate,2,2020-02-02
+82,Casey Gray 082,Consumer,3,2019-08-21
+83,Quinn Brooks 083,Consumer,4,2020-06-20
+84,Rowan Ross 084,Corporate,5,2023-05-19
+85,Alex Patel 085,Consumer,5,2022-12-30
+86,Avery Bailey 086,Consumer,4,2020-05-28
+87,Reese Price 087,Corporate,2,2020-07-16
+88,Alex Rivera 088,Consumer,2,2023-11-23
+89,Quinn Rivera 089,Consumer,4,2024-05-11
+90,Alex Bennett 090,Consumer,3,2020-12-05
+91,Cameron Rivera 091,Consumer,1,2024-09-02
+92,Taylor Bennett 092,Consumer,5,2021-07-24
+93,Riley Price 093,Consumer,5,2022-06-26
+94,Morgan Coleman 094,Consumer,4,2021-11-21
+95,Skyler Bennett 095,Small Business,5,2020-08-06
+96,Avery Rivera 096,Small Business,3,2020-08-06
+97,Riley Rivera 097,Corporate,5,2023-02-25
+98,Taylor Price 098,Consumer,3,2019-04-11
+99,Parker Patel 099,Small Business,1,2023-01-23
+100,Riley Kim 100,Corporate,2,2024-05-27
+101,Morgan Brooks 101,Consumer,4,2019-04-21
+102,Parker Diaz 102,Consumer,1,2024-09-30
+103,Cameron Ward 103,Consumer,4,2020-12-01
+104,Skyler Brooks 104,Consumer,4,2023-02-20
+105,Hayden Kim 105,Corporate,5,2019-07-08
+106,Casey Bennett 106,Corporate,4,2021-06-22
+107,Alex Carter 107,Corporate,1,2023-08-31
+108,Rowan Reed 108,Consumer,4,2022-03-06
+109,Avery Diaz 109,Consumer,3,2024-06-21
+110,Cameron Kim 110,Small Business,2,2020-04-08
+111,Skyler Diaz 111,Consumer,1,2021-06-05
+112,Taylor Brooks 112,Consumer,1,2019-05-21
+113,Reese Brooks 113,Consumer,3,2023-06-25
+114,Quinn Carter 114,Small Business,5,2024-01-22
+115,Parker Bailey 115,Small Business,3,2020-01-25
+116,Taylor Brooks 116,Small Business,3,2021-04-26
+117,Parker Patel 117,Corporate,3,2023-03-10
+118,Cameron Bailey 118,Consumer,4,2022-05-15
+119,Parker Kim 119,Corporate,5,2023-05-27
+120,Morgan Foster 120,Consumer,5,2019-08-06
+121,Taylor Price 121,Consumer,4,2024-01-20
+122,Riley Carter 122,Small Business,4,2024-09-15
+123,Parker Bennett 123,Small Business,5,2024-08-25
+124,Quinn Gray 124,Consumer,4,2023-07-20
+125,Hayden Ward 125,Consumer,5,2020-02-06
+126,Riley Reed 126,Consumer,2,2022-09-25
+127,Parker Murphy 127,Small Business,3,2023-01-29
+128,Jordan Foster 128,Consumer,3,2021-07-05
+129,Rowan Foster 129,Corporate,3,2022-05-29
+130,Drew Coleman 130,Corporate,1,2020-01-27
+131,Riley Patel 131,Small Business,3,2023-12-21
+132,Avery Brooks 132,Consumer,4,2022-01-05
+133,Parker Gray 133,Consumer,5,2019-12-08
+134,Skyler Murphy 134,Consumer,3,2024-12-23
+135,Avery Patel 135,Consumer,3,2022-04-29
+136,Skyler Bailey 136,Consumer,5,2022-11-02
+137,Parker Foster 137,Consumer,2,2024-11-05
+138,Riley Brooks 138,Consumer,3,2022-08-18
+139,Alex Patel 139,Consumer,2,2024-03-24
+140,Skyler Diaz 140,Small Business,1,2024-02-25
+141,Morgan Brooks 141,Small Business,5,2022-10-10
+142,Hayden Reed 142,Corporate,3,2021-07-04
+143,Avery Reed 143,Corporate,3,2024-01-02
+144,Parker Gray 144,Consumer,2,2022-09-18
+145,Cameron Diaz 145,Corporate,3,2024-12-04
+146,Alex Reed 146,Corporate,1,2019-11-11
+147,Hayden Rivera 147,Consumer,4,2020-09-30
+148,Alex Ward 148,Corporate,1,2024-03-01
+149,Reese Diaz 149,Small Business,3,2024-05-12
+150,Taylor Foster 150,Consumer,2,2020-11-08
+151,Taylor Bennett 151,Small Business,2,2020-11-13
+152,Drew Coleman 152,Small Business,5,2023-02-19
+153,Morgan Kim 153,Consumer,5,2020-03-22
+154,Reese Ward 154,Consumer,2,2023-03-11
+155,Hayden Bennett 155,Corporate,2,2021-03-31
+156,Hayden Bailey 156,Consumer,4,2022-09-22
+157,Parker Patel 157,Small Business,3,2022-06-01
+158,Skyler Coleman 158,Consumer,3,2020-07-31
+159,Hayden Coleman 159,Consumer,3,2019-12-08
+160,Morgan Patel 160,Small Business,1,2019-08-02
+161,Hayden Reed 161,Consumer,5,2019-01-21
+162,Jordan Bailey 162,Corporate,4,2019-03-28
+163,Cameron Diaz 163,Corporate,4,2021-02-06
+164,Morgan Patel 164,Consumer,2,2020-09-20
+165,Reese Patel 165,Consumer,4,2021-09-14
+166,Drew Rivera 166,Small Business,3,2024-08-11
+167,Rowan Brooks 167,Small Business,4,2023-09-01
+168,Morgan Brooks 168,Consumer,5,2023-01-09
+169,Riley Bailey 169,Small Business,5,2021-05-09
+170,Parker Carter 170,Corporate,4,2022-10-12
+171,Avery Brooks 171,Corporate,2,2019-11-25
+172,Reese Ross 172,Corporate,3,2021-08-10
+173,Quinn Bailey 173,Small Business,3,2020-11-26
+174,Cameron Patel 174,Consumer,1,2024-07-01
+175,Skyler Carter 175,Consumer,2,2022-12-23
+176,Morgan Kim 176,Consumer,1,2021-12-24
+177,Morgan Reed 177,Consumer,1,2021-01-09
+178,Riley Reed 178,Corporate,3,2022-11-10
+179,Rowan Coleman 179,Corporate,4,2024-08-30
+180,Avery Reed 180,Corporate,5,2023-02-02
+181,Jordan Ward 181,Consumer,2,2019-02-16
+182,Skyler Foster 182,Consumer,5,2019-06-11
+183,Skyler Reed 183,Consumer,3,2022-09-15
+184,Jamie Price 184,Small Business,2,2020-09-01
+185,Casey Gray 185,Consumer,4,2024-01-15
+186,Jordan Murphy 186,Corporate,1,2019-10-28
+187,Skyler Gray 187,Small Business,2,2021-09-15
+188,Morgan Diaz 188,Corporate,1,2023-10-07
+189,Skyler Gray 189,Consumer,2,2020-10-19
+190,Parker Coleman 190,Small Business,5,2023-09-17
+191,Rowan Rivera 191,Consumer,3,2024-03-16
+192,Riley Ross 192,Corporate,1,2024-11-13
+193,Cameron Ward 193,Small Business,5,2020-12-25
+194,Riley Kim 194,Corporate,5,2021-09-17
+195,Quinn Brooks 195,Consumer,2,2022-09-15
+196,Avery Carter 196,Corporate,3,2021-01-29
+197,Casey Foster 197,Small Business,4,2020-12-03
+198,Cameron Foster 198,Consumer,5,2019-06-25
+199,Skyler Ward 199,Corporate,2,2020-03-26
+200,Jamie Reed 200,Consumer,3,2024-06-07
+201,Avery Rivera 201,Consumer,2,2024-05-09
+202,Reese Reed 202,Consumer,4,2019-02-27
+203,Jordan Coleman 203,Corporate,4,2024-06-06
+204,Cameron Ross 204,Corporate,3,2020-08-10
+205,Skyler Carter 205,Corporate,4,2024-03-23
+206,Avery Rivera 206,Consumer,3,2022-01-01
+207,Jordan Rivera 207,Consumer,4,2019-03-11
+208,Quinn Bennett 208,Corporate,4,2022-05-08
+209,Alex Foster 209,Corporate,1,2023-02-22
+210,Reese Bailey 210,Consumer,3,2020-11-19
+211,Quinn Bennett 211,Consumer,1,2022-09-15
+212,Skyler Rivera 212,Small Business,3,2019-03-12
+213,Jordan Patel 213,Consumer,5,2024-10-25
+214,Riley Reed 214,Corporate,3,2019-09-05
+215,Jordan Coleman 215,Corporate,2,2023-11-08
+216,Reese Coleman 216,Consumer,4,2020-01-02
+217,Casey Patel 217,Consumer,4,2021-02-16
+218,Riley Coleman 218,Corporate,2,2022-06-29
+219,Jamie Foster 219,Consumer,5,2022-03-07
+220,Jordan Coleman 220,Consumer,3,2023-10-05
+221,Avery Brooks 221,Corporate,3,2023-06-01
+222,Quinn Foster 222,Consumer,5,2020-04-21
+223,Drew Foster 223,Consumer,2,2023-11-01
+224,Casey Ross 224,Corporate,2,2022-09-02
+225,Casey Brooks 225,Consumer,1,2024-10-15
+226,Jamie Murphy 226,Small Business,5,2024-12-22
+227,Morgan Price 227,Corporate,4,2020-01-31
+228,Quinn Reed 228,Consumer,4,2024-10-09
+229,Parker Kim 229,Corporate,1,2022-05-31
+230,Skyler Carter 230,Small Business,1,2022-06-21
+231,Reese Ward 231,Corporate,1,2020-08-16
+232,Riley Diaz 232,Consumer,4,2019-03-20
+233,Reese Reed 233,Consumer,3,2023-03-20
+234,Hayden Patel 234,Consumer,1,2022-04-19
+235,Casey Bailey 235,Consumer,3,2019-09-08
+236,Reese Carter 236,Consumer,3,2022-08-17
+237,Rowan Rivera 237,Consumer,2,2020-03-22
+238,Quinn Brooks 238,Consumer,1,2023-08-29
+239,Reese Gray 239,Consumer,5,2021-07-29
+240,Jordan Rivera 240,Consumer,3,2024-08-02
+241,Parker Foster 241,Corporate,5,2021-03-25
+242,Avery Ross 242,Corporate,2,2023-12-28
+243,Jamie Murphy 243,Consumer,1,2019-04-20
+244,Cameron Ward 244,Small Business,5,2024-02-08
+245,Cameron Diaz 245,Consumer,4,2020-05-31
+246,Avery Carter 246,Consumer,3,2023-05-30
+247,Cameron Carter 247,Consumer,1,2020-12-05
+248,Reese Kim 248,Consumer,4,2020-01-03
+249,Morgan Gray 249,Small Business,4,2024-07-15
+250,Cameron Brooks 250,Small Business,3,2019-09-05
+251,Avery Diaz 251,Small Business,4,2022-01-25
+252,Drew Ward 252,Consumer,5,2022-03-09
+253,Hayden Price 253,Small Business,1,2022-01-15
+254,Skyler Ward 254,Consumer,3,2024-11-24
+255,Rowan Carter 255,Consumer,1,2019-02-20
+256,Morgan Murphy 256,Consumer,3,2019-06-08
+257,Morgan Kim 257,Corporate,4,2021-10-17
+258,Casey Kim 258,Consumer,4,2021-10-18
+259,Hayden Foster 259,Consumer,3,2019-04-13
+260,Avery Reed 260,Small Business,2,2023-02-28
+261,Reese Bailey 261,Consumer,5,2024-10-05
+262,Avery Patel 262,Corporate,1,2024-12-15
+263,Quinn Coleman 263,Small Business,1,2024-05-14
+264,Riley Kim 264,Small Business,3,2023-06-09
+265,Parker Patel 265,Small Business,4,2024-08-16
+266,Parker Gray 266,Consumer,4,2019-10-14
+267,Reese Brooks 267,Small Business,4,2023-06-06
+268,Parker Diaz 268,Consumer,5,2022-03-25
+269,Alex Bailey 269,Corporate,4,2020-12-30
+270,Cameron Bennett 270,Corporate,5,2023-11-04
+271,Casey Ward 271,Consumer,2,2024-03-12
+272,Riley Gray 272,Consumer,5,2022-12-16
+273,Drew Reed 273,Consumer,5,2022-01-02
+274,Parker Rivera 274,Consumer,2,2022-03-30
+275,Casey Coleman 275,Corporate,2,2023-08-20
+276,Jordan Ross 276,Consumer,1,2023-02-06
+277,Jamie Ward 277,Consumer,3,2023-01-14
+278,Rowan Ward 278,Consumer,5,2019-01-31
+279,Rowan Coleman 279,Small Business,4,2021-08-27
+280,Cameron Murphy 280,Corporate,2,2019-09-25
+281,Cameron Reed 281,Consumer,4,2019-07-07
+282,Rowan Coleman 282,Small Business,2,2024-07-07
+283,Taylor Coleman 283,Small Business,1,2022-12-15
+284,Parker Price 284,Consumer,4,2019-06-21
+285,Drew Bennett 285,Consumer,5,2020-06-11
+286,Skyler Carter 286,Corporate,5,2024-01-14
+287,Casey Murphy 287,Corporate,3,2022-06-10
+288,Riley Coleman 288,Small Business,1,2019-06-24
+289,Rowan Patel 289,Consumer,3,2023-09-28
+290,Jordan Murphy 290,Consumer,4,2021-10-14
+291,Jamie Patel 291,Corporate,2,2022-10-22
+292,Skyler Price 292,Consumer,2,2020-10-21
+293,Casey Patel 293,Small Business,2,2020-03-10
+294,Skyler Diaz 294,Consumer,2,2022-01-25
+295,Reese Rivera 295,Small Business,3,2019-06-19
+296,Hayden Gray 296,Consumer,4,2022-08-13
+297,Skyler Diaz 297,Consumer,3,2022-07-24
+298,Hayden Bailey 298,Corporate,1,2021-07-03
+299,Jordan Diaz 299,Consumer,5,2024-06-15
+300,Morgan Reed 300,Corporate,2,2020-11-26
+301,Avery Murphy 301,Consumer,2,2022-01-19
+302,Parker Reed 302,Corporate,3,2023-06-08
+303,Avery Diaz 303,Consumer,4,2020-03-30
+304,Quinn Ward 304,Consumer,3,2021-09-17
+305,Reese Foster 305,Consumer,4,2020-01-22
+306,Casey Bailey 306,Small Business,2,2023-02-05
+307,Quinn Ross 307,Consumer,4,2019-07-08
+308,Jordan Bennett 308,Corporate,4,2020-03-25
+309,Quinn Kim 309,Consumer,5,2020-11-17
+310,Parker Bailey 310,Consumer,5,2024-03-21
+311,Quinn Reed 311,Consumer,5,2023-08-22
+312,Cameron Rivera 312,Consumer,5,2023-02-08
+313,Parker Brooks 313,Small Business,2,2023-06-23
+314,Drew Rivera 314,Small Business,5,2021-01-27
+315,Rowan Bennett 315,Consumer,4,2021-10-18
+316,Quinn Bailey 316,Consumer,1,2021-02-25
+317,Parker Carter 317,Consumer,4,2022-01-06
+318,Casey Ward 318,Consumer,4,2020-04-25
+319,Avery Bennett 319,Corporate,1,2023-07-16
+320,Rowan Bailey 320,Consumer,5,2024-04-09
+321,Morgan Reed 321,Consumer,3,2023-10-30
+322,Skyler Diaz 322,Consumer,4,2022-10-07
+323,Avery Ross 323,Consumer,1,2021-04-22
+324,Riley Bailey 324,Corporate,4,2023-04-30
+325,Morgan Bailey 325,Small Business,2,2020-12-01
+326,Drew Bailey 326,Consumer,5,2022-07-09
+327,Hayden Price 327,Consumer,3,2023-11-08
+328,Cameron Rivera 328,Corporate,2,2023-06-11
+329,Rowan Brooks 329,Corporate,4,2019-05-23
+330,Avery Ross 330,Small Business,5,2022-09-11
+331,Casey Reed 331,Consumer,4,2021-09-24
+332,Reese Reed 332,Consumer,1,2022-04-06
+333,Cameron Ross 333,Corporate,1,2021-04-11
+334,Hayden Murphy 334,Corporate,2,2020-11-25
+335,Drew Price 335,Corporate,4,2019-02-12
+336,Skyler Coleman 336,Consumer,4,2024-08-17
+337,Riley Murphy 337,Consumer,5,2021-05-10
+338,Drew Patel 338,Corporate,4,2020-05-24
+339,Skyler Ward 339,Consumer,2,2021-04-26
+340,Quinn Foster 340,Corporate,2,2021-06-07
+341,Cameron Ross 341,Small Business,3,2023-10-21
+342,Reese Foster 342,Consumer,1,2020-12-26
+343,Reese Diaz 343,Consumer,5,2020-02-15
+344,Jamie Coleman 344,Corporate,4,2020-10-26
+345,Rowan Coleman 345,Corporate,5,2022-07-20
+346,Alex Brooks 346,Corporate,1,2021-02-06
+347,Parker Price 347,Small Business,4,2020-07-28
+348,Jamie Bailey 348,Consumer,1,2022-01-22
+349,Taylor Rivera 349,Small Business,5,2022-02-14
+350,Skyler Rivera 350,Consumer,1,2019-11-08
+351,Cameron Ross 351,Corporate,4,2024-09-11
+352,Reese Reed 352,Corporate,2,2024-11-01
+353,Drew Ross 353,Corporate,1,2023-03-11
+354,Casey Foster 354,Consumer,3,2020-03-01
+355,Parker Price 355,Consumer,1,2024-07-16
+356,Jamie Foster 356,Small Business,5,2022-02-03
+357,Jordan Gray 357,Consumer,4,2024-01-16
+358,Parker Ross 358,Consumer,1,2022-04-09
+359,Quinn Ross 359,Small Business,3,2019-08-23
+360,Drew Carter 360,Consumer,4,2022-11-27
+361,Alex Carter 361,Consumer,2,2020-10-29
+362,Taylor Rivera 362,Consumer,1,2021-12-10
+363,Hayden Gray 363,Consumer,4,2024-09-17
+364,Parker Coleman 364,Small Business,1,2019-05-01
+365,Cameron Diaz 365,Corporate,1,2022-03-22
+366,Hayden Ward 366,Small Business,4,2023-02-11
+367,Parker Price 367,Consumer,1,2024-10-04
+368,Quinn Kim 368,Consumer,1,2022-10-08
+369,Jordan Bennett 369,Corporate,1,2020-01-16
+370,Quinn Carter 370,Corporate,3,2019-04-16
+371,Hayden Bailey 371,Consumer,1,2022-05-21
+372,Jamie Patel 372,Consumer,4,2023-08-27
+373,Parker Ward 373,Consumer,1,2021-07-06
+374,Quinn Reed 374,Consumer,3,2021-10-28
+375,Alex Ward 375,Consumer,3,2020-02-15
+376,Alex Patel 376,Consumer,1,2023-07-23
+377,Avery Ward 377,Consumer,5,2019-01-22
+378,Casey Price 378,Consumer,4,2020-06-21
+379,Casey Diaz 379,Corporate,4,2022-10-05
+380,Riley Gray 380,Corporate,4,2024-12-28
+381,Morgan Reed 381,Corporate,4,2020-01-21
+382,Casey Diaz 382,Consumer,3,2020-06-04
+383,Rowan Coleman 383,Consumer,3,2020-03-13
+384,Morgan Reed 384,Small Business,4,2023-01-04
+385,Riley Reed 385,Consumer,4,2019-05-29
+386,Taylor Gray 386,Small Business,3,2022-01-12
+387,Hayden Ross 387,Consumer,4,2019-07-05
+388,Quinn Foster 388,Consumer,1,2022-08-19
+389,Reese Price 389,Consumer,4,2019-10-09
+390,Casey Carter 390,Consumer,1,2024-02-23
+391,Drew Brooks 391,Consumer,5,2024-02-10
+392,Skyler Ross 392,Consumer,2,2022-02-16
+393,Morgan Bennett 393,Consumer,2,2024-04-14
+394,Reese Rivera 394,Consumer,4,2024-03-08
+395,Taylor Price 395,Corporate,3,2023-08-24
+396,Rowan Diaz 396,Consumer,5,2020-06-15
+397,Hayden Price 397,Small Business,3,2024-08-28
+398,Morgan Bailey 398,Corporate,5,2022-12-04
+399,Taylor Ross 399,Consumer,5,2022-06-12
+400,Morgan Ward 400,Small Business,5,2023-01-12
+401,Taylor Ross 401,Consumer,5,2023-03-31
+402,Parker Rivera 402,Corporate,2,2023-03-31
+403,Jordan Murphy 403,Consumer,5,2024-02-24
+404,Quinn Rivera 404,Consumer,1,2020-08-11
+405,Jordan Bennett 405,Consumer,3,2024-03-11
+406,Skyler Bailey 406,Corporate,1,2021-09-18
+407,Jordan Kim 407,Corporate,3,2019-06-03
+408,Riley Reed 408,Corporate,1,2022-04-30
+409,Drew Coleman 409,Consumer,3,2023-08-13
+410,Skyler Carter 410,Consumer,2,2022-02-08
+411,Hayden Bennett 411,Small Business,3,2022-09-05
+412,Rowan Bennett 412,Consumer,5,2024-02-10
+413,Reese Price 413,Corporate,3,2022-11-27
+414,Parker Patel 414,Consumer,5,2020-04-11
+415,Cameron Bennett 415,Consumer,1,2021-09-17
+416,Hayden Gray 416,Corporate,5,2024-11-12
+417,Jordan Murphy 417,Consumer,1,2021-04-12
+418,Hayden Ross 418,Small Business,4,2024-11-08
+419,Quinn Diaz 419,Small Business,4,2020-05-26
+420,Cameron Kim 420,Consumer,3,2020-01-06
+421,Alex Price 421,Consumer,2,2020-05-16
+422,Casey Murphy 422,Consumer,3,2020-11-23
+423,Cameron Bailey 423,Corporate,2,2020-10-22
+424,Quinn Carter 424,Corporate,3,2021-01-01
+425,Parker Murphy 425,Small Business,1,2021-05-10
+426,Morgan Reed 426,Consumer,4,2022-10-03
+427,Jamie Bennett 427,Small Business,2,2019-08-14
+428,Parker Coleman 428,Corporate,3,2021-12-13
+429,Taylor Kim 429,Consumer,4,2021-11-14
+430,Parker Coleman 430,Small Business,3,2020-07-04
+431,Reese Ward 431,Corporate,4,2022-05-05
+432,Rowan Carter 432,Consumer,1,2023-08-11
+433,Quinn Price 433,Corporate,3,2023-07-14
+434,Cameron Patel 434,Corporate,4,2021-07-25
+435,Riley Reed 435,Consumer,4,2019-02-16
+436,Skyler Carter 436,Corporate,2,2022-04-14
+437,Alex Kim 437,Corporate,4,2019-12-02
+438,Jamie Foster 438,Small Business,5,2020-11-06
+439,Cameron Murphy 439,Corporate,1,2020-06-03
+440,Parker Kim 440,Corporate,1,2023-11-21
+441,Quinn Carter 441,Corporate,4,2020-07-17
+442,Morgan Patel 442,Consumer,5,2022-12-30
+443,Skyler Ross 443,Small Business,3,2021-05-05
+444,Reese Carter 444,Corporate,3,2019-05-24
+445,Jordan Foster 445,Consumer,4,2020-12-24
+446,Reese Gray 446,Consumer,4,2023-07-24
+447,Jamie Gray 447,Small Business,5,2024-06-18
+448,Rowan Reed 448,Small Business,1,2024-07-31
+449,Alex Bennett 449,Corporate,2,2022-07-23
+450,Jordan Brooks 450,Small Business,2,2021-01-18
+451,Taylor Brooks 451,Corporate,4,2020-02-17
+452,Parker Gray 452,Corporate,5,2023-02-19
+453,Hayden Foster 453,Corporate,2,2019-11-14
+454,Taylor Diaz 454,Small Business,4,2024-11-05
+455,Jordan Bailey 455,Consumer,2,2020-02-06
+456,Morgan Price 456,Consumer,4,2022-07-28
+457,Cameron Bailey 457,Small Business,1,2023-08-23
+458,Quinn Diaz 458,Consumer,2,2021-05-06
+459,Skyler Rivera 459,Consumer,5,2023-12-27
+460,Taylor Reed 460,Consumer,5,2022-07-01
+461,Hayden Foster 461,Consumer,5,2024-04-12
+462,Quinn Murphy 462,Consumer,1,2021-08-21
+463,Rowan Foster 463,Consumer,2,2020-11-12
+464,Drew Diaz 464,Small Business,5,2022-07-19
+465,Avery Ross 465,Consumer,1,2020-07-16
+466,Rowan Brooks 466,Small Business,4,2023-12-23
+467,Hayden Kim 467,Consumer,3,2022-10-20
+468,Drew Ward 468,Small Business,2,2024-03-14
+469,Casey Brooks 469,Corporate,2,2021-06-11
+470,Avery Coleman 470,Corporate,2,2019-01-20
+471,Rowan Patel 471,Consumer,5,2024-11-08
+472,Rowan Gray 472,Consumer,3,2022-06-17
+473,Hayden Reed 473,Corporate,2,2024-09-29
+474,Hayden Carter 474,Corporate,5,2023-12-28
+475,Hayden Ward 475,Consumer,4,2022-01-31
+476,Hayden Bennett 476,Consumer,1,2019-08-31
+477,Parker Coleman 477,Consumer,2,2020-01-29
+478,Reese Patel 478,Consumer,3,2024-07-05
+479,Avery Kim 479,Consumer,5,2021-09-18
+480,Morgan Diaz 480,Consumer,4,2019-10-15
+481,Quinn Carter 481,Corporate,2,2019-11-27
+482,Rowan Patel 482,Corporate,1,2020-03-10
+483,Riley Rivera 483,Consumer,5,2021-10-31
+484,Parker Gray 484,Corporate,3,2023-10-24
+485,Parker Ross 485,Corporate,2,2023-05-30
+486,Parker Price 486,Consumer,5,2021-12-25
+487,Casey Ward 487,Small Business,2,2022-12-30
+488,Hayden Reed 488,Consumer,5,2021-08-01
+489,Skyler Price 489,Consumer,3,2022-10-17
+490,Quinn Bailey 490,Corporate,2,2019-09-22
+491,Drew Patel 491,Consumer,5,2021-04-01
+492,Reese Diaz 492,Corporate,2,2024-02-11
+493,Drew Murphy 493,Consumer,4,2022-07-12
+494,Rowan Price 494,Consumer,3,2024-12-14
+495,Reese Coleman 495,Corporate,1,2022-01-04
+496,Parker Rivera 496,Consumer,4,2021-10-27
+497,Drew Ross 497,Corporate,1,2019-02-23
+498,Casey Carter 498,Consumer,5,2024-06-13
+499,Drew Carter 499,Small Business,3,2024-09-29
+500,Skyler Brooks 500,Consumer,5,2024-12-09

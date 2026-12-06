@@ -1,0 +1,50 @@
+-- Model table names: sales_fact, orders, customers, products, categories, regions
+-- sales_fact contains one row per order detail and dimension labels.
+Revenue =
+CALCULATE ( SUM ( sales_fact[net_revenue] ), sales_fact[status] = "Completed" )
+
+Profit =
+CALCULATE ( SUM ( sales_fact[profit] ), sales_fact[status] = "Completed" )
+
+Completed Orders =
+CALCULATE ( DISTINCTCOUNT ( sales_fact[order_id] ), sales_fact[status] = "Completed" )
+
+Average Order Value = DIVIDE ( [Revenue], [Completed Orders] )
+
+Profit Margin = DIVIDE ( [Profit], [Revenue] )
+
+Returned Orders =
+CALCULATE ( DISTINCTCOUNT ( orders[order_id] ), orders[status] = "Returned" )
+
+Cancelled Orders =
+CALCULATE ( DISTINCTCOUNT ( orders[order_id] ), orders[status] = "Cancelled" )
+
+Repeat Customers =
+COUNTROWS (
+    FILTER (
+        VALUES ( customers[customer_id] ),
+        CALCULATE ( DISTINCTCOUNT ( sales_fact[order_id] ), sales_fact[status] = "Completed" ) >= 2
+    )
+)
+
+Repeat Customer Rate = DIVIDE ( [Repeat Customers], DISTINCTCOUNT ( customers[customer_id] ) )
+
+Revenue Previous Month =
+CALCULATE ( [Revenue], DATEADD ( 'Date'[Date], -1, MONTH ) )
+
+Revenue MoM % = DIVIDE ( [Revenue] - [Revenue Previous Month], [Revenue Previous Month] )
+
+Revenue Previous Year =
+CALCULATE ( [Revenue], DATEADD ( 'Date'[Date], -1, YEAR ) )
+
+Revenue YoY % = DIVIDE ( [Revenue] - [Revenue Previous Year], [Revenue Previous Year] )
+
+Discounted Revenue =
+CALCULATE ( [Revenue], sales_fact[discount_pct] > 0 )
+
+Realized Units =
+CALCULATE ( SUM ( sales_fact[quantity] ), sales_fact[status] = "Completed" )
+
+-- Create a marked Date table in Power BI:
+-- Date = CALENDAR ( MIN ( sales_fact[order_date] ), MAX ( sales_fact[order_date] ) )
+-- Add Year, Month, Month Number columns and sort Month by Month Number.

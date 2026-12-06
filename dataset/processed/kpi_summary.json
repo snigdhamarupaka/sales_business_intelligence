@@ -1,0 +1,266 @@
+{
+  "row_counts": {
+    "regions": 5,
+    "categories": 5,
+    "customers": 500,
+    "products": 50,
+    "orders": 9000,
+    "order_details": 12665
+  },
+  "completed_orders": 8354,
+  "returned_orders": 369,
+  "cancelled_orders": 277,
+  "revenue": 2712470.1625,
+  "profit": 1216697.1625,
+  "profit_margin": 0.4485568834344736,
+  "average_order_value": 324.69118536030646,
+  "repeat_customer_rate": 0.65,
+  "category": [
+    {
+      "category_name": "Fitness",
+      "revenue": 717003.7725,
+      "profit": 298058.7725,
+      "margin": 0.41570042436561944
+    },
+    {
+      "category_name": "Technology",
+      "revenue": 650774.4935,
+      "profit": 284263.4935,
+      "margin": 0.43680798239521046
+    },
+    {
+      "category_name": "Home & Living",
+      "revenue": 541363.9585,
+      "profit": 260671.9585,
+      "margin": 0.4815096284249592
+    },
+    {
+      "category_name": "Outdoor",
+      "revenue": 513931.5195,
+      "profit": 239316.5195,
+      "margin": 0.46565838135950327
+    },
+    {
+      "category_name": "Office Supplies",
+      "revenue": 289396.4185,
+      "profit": 134386.4185,
+      "margin": 0.4643679393012253
+    }
+  ],
+  "region": [
+    {
+      "region_name": "North",
+      "revenue": 568991.4285,
+      "profit": 261287.4285,
+      "margin": 0.45921153713829627
+    },
+    {
+      "region_name": "West",
+      "revenue": 583293.957,
+      "profit": 258854.957,
+      "margin": 0.44378131111
+    },
+    {
+      "region_name": "South",
+      "revenue": 560418.4475,
+      "profit": 254334.4475,
+      "margin": 0.4538295422546739
+    },
+    {
+      "region_name": "East",
+      "revenue": 531550.484,
+      "profit": 236346.484,
+      "margin": 0.44463600563667244
+    },
+    {
+      "region_name": "Central",
+      "revenue": 468215.8455,
+      "profit": 205873.8455,
+      "margin": 0.4396985866211997
+    }
+  ],
+  "segment": [
+    {
+      "segment": "Consumer",
+      "revenue": 1377781.5045,
+      "profit": 583144.5045,
+      "orders": 4487,
+      "revenue_share": 0.5079434692214794
+    },
+    {
+      "segment": "Corporate",
+      "revenue": 837427.8075,
+      "profit": 406972.8075,
+      "orders": 2364,
+      "revenue_share": 0.3087325416800783
+    },
+    {
+      "segment": "Small Business",
+      "revenue": 497260.8505,
+      "profit": 226579.8505,
+      "orders": 1503,
+      "revenue_share": 0.18332398909844227
+    }
+  ],
+  "monthly_peak": {
+    "month": "2023-05",
+    "revenue": 75317.0725
+  },
+  "monthly_low": {
+    "month": "2025-10",
+    "revenue": 28639.754
+  },
+  "top_calendar_months": [
+    {
+      "month": "May",
+      "revenue": 291652.5905
+    },
+    {
+      "month": "March",
+      "revenue": 279626.4955
+    },
+    {
+      "month": "April",
+      "revenue": 274214.1935
+    }
+  ],
+  "declining_products": [
+    {
+      "product_id": 17,
+      "product_name": "Area Rug",
+      "2024": 11553.9805,
+      "2025": 6260.1615,
+      "yoy_growth": -0.4581814033700333
+    },
+    {
+      "product_id": 50,
+      "product_name": "Bench Press",
+      "2024": 43434.926,
+      "2025": 32404.1855,
+      "yoy_growth": -0.25396015409350525
+    },
+    {
+      "product_id": 3,
+      "product_name": "USB-C Hub",
+      "2024": 4397.8425,
+      "2025": 3311.855,
+      "yoy_growth": -0.24693642393969306
+    },
+    {
+      "product_id": 16,
+      "product_name": "Coffee Maker",
+      "2024": 12105.633,
+      "2025": 9413.7765,
+      "yoy_growth": -0.2223639606454284
+    },
+    {
+      "product_id": 25,
+      "product_name": "Whiteboard",
+      "2024": 9241.813,
+      "2025": 7460.073,
+      "yoy_growth": -0.1927911763633391
+    }
+  ],
+  "discount_bands": [
+    {
+      "discount_band": "0-4.9%",
+      "revenue": 1291186.18,
+      "profit": 623569.18,
+      "line_count": 4633,
+      "margin": 0.4829428858973693
+    },
+    {
+      "discount_band": "5-14.9%",
+      "revenue": 896241.844,
+      "profit": 396795.844,
+      "line_count": 4122,
+      "margin": 0.4427330041064228
+    },
+    {
+      "discount_band": "15-24.9%",
+      "revenue": 451435.1455,
+      "profit": 174701.1455,
+      "line_count": 2427,
+      "margin": 0.3869905727133955
+    },
+    {
+      "discount_band": "25%+",
+      "revenue": 73606.993,
+      "profit": 21630.992999999995,
+      "line_count": 579,
+      "margin": 0.29387143963345974
+    }
+  ],
+  "status_share": {
+    "Completed": 0.9282222222222222,
+    "Returned": 0.041,
+    "Cancelled": 0.03077777777777778
+  },
+  "data_quality": {
+    "duplicate_order_keys": 0,
+    "duplicate_detail_keys": 0,
+    "missing_values": 0
+  },
+  "top_customers": [
+    {
+      "customer_id": 162,
+      "customer_name": "Jordan Bailey 162",
+      "segment": "Corporate",
+      "net_revenue": 34675.496
+    },
+    {
+      "customer_id": 160,
+      "customer_name": "Morgan Patel 160",
+      "segment": "Small Business",
+      "net_revenue": 34585.7065
+    },
+    {
+      "customer_id": 82,
+      "customer_name": "Casey Gray 082",
+      "segment": "Consumer",
+      "net_revenue": 33770.7365
+    },
+    {
+      "customer_id": 352,
+      "customer_name": "Reese Reed 352",
+      "segment": "Corporate",
+      "net_revenue": 32680.195
+    },
+    {
+      "customer_id": 281,
+      "customer_name": "Cameron Reed 281",
+      "segment": "Consumer",
+      "net_revenue": 30677.8695
+    },
+    {
+      "customer_id": 300,
+      "customer_name": "Morgan Reed 300",
+      "segment": "Corporate",
+      "net_revenue": 30473.0315
+    },
+    {
+      "customer_id": 354,
+      "customer_name": "Casey Foster 354",
+      "segment": "Consumer",
+      "net_revenue": 30287.7685
+    },
+    {
+      "customer_id": 253,
+      "customer_name": "Hayden Price 253",
+      "segment": "Small Business",
+      "net_revenue": 30281.981
+    },
+    {
+      "customer_id": 283,
+      "customer_name": "Taylor Coleman 283",
+      "segment": "Small Business",
+      "net_revenue": 30180.627
+    },
+    {
+      "customer_id": 439,
+      "customer_name": "Cameron Murphy 439",
+      "segment": "Corporate",
+      "net_revenue": 29930.281
+    }
+  ]
+}
