@@ -1,50 +1,68 @@
--- Model table names: sales_fact, orders, customers, products, categories, regions
--- sales_fact contains one row per order detail and dimension labels.
-Revenue =
-CALCULATE ( SUM ( sales_fact[net_revenue] ), sales_fact[status] = "Completed" )
+-- Create these measures in Power BI using the six imported source tables.
 
-Profit =
-CALCULATE ( SUM ( sales_fact[profit] ), sales_fact[status] = "Completed" )
-
-Completed Orders =
-CALCULATE ( DISTINCTCOUNT ( sales_fact[order_id] ), sales_fact[status] = "Completed" )
-
-Average Order Value = DIVIDE ( [Revenue], [Completed Orders] )
-
-Profit Margin = DIVIDE ( [Profit], [Revenue] )
-
-Returned Orders =
-CALCULATE ( DISTINCTCOUNT ( orders[order_id] ), orders[status] = "Returned" )
-
-Cancelled Orders =
-CALCULATE ( DISTINCTCOUNT ( orders[order_id] ), orders[status] = "Cancelled" )
-
-Repeat Customers =
-COUNTROWS (
-    FILTER (
-        VALUES ( customers[customer_id] ),
-        CALCULATE ( DISTINCTCOUNT ( sales_fact[order_id] ), sales_fact[status] = "Completed" ) >= 2
-    )
+Total Revenue =
+CALCULATE (
+    SUMX (
+        'Order Details',
+        'Order Details'[quantity]
+            * 'Order Details'[unit_price]
+            * ( 1 - 'Order Details'[discount_pct] )
+    ),
+    'Orders'[status] = "Completed"
 )
 
-Repeat Customer Rate = DIVIDE ( [Repeat Customers], DISTINCTCOUNT ( customers[customer_id] ) )
+Total Profit =
+CALCULATE (
+    SUMX (
+        'Order Details',
+        'Order Details'[quantity]
+            * (
+                'Order Details'[unit_price]
+                    * ( 1 - 'Order Details'[discount_pct] )
+                    - 'Order Details'[unit_cost]
+            )
+    ),
+    'Orders'[status] = "Completed"
+)
 
-Revenue Previous Month =
-CALCULATE ( [Revenue], DATEADD ( 'Date'[Date], -1, MONTH ) )
+Total Orders =
+CALCULATE (
+    DISTINCTCOUNT ( 'Orders'[order_id] ),
+    'Orders'[status] = "Completed"
+)
 
-Revenue MoM % = DIVIDE ( [Revenue] - [Revenue Previous Month], [Revenue Previous Month] )
+Profit Margin = DIVIDE ( [Total Profit], [Total Revenue] )
 
-Revenue Previous Year =
-CALCULATE ( [Revenue], DATEADD ( 'Date'[Date], -1, YEAR ) )
+Average Order Value = DIVIDE ( [Total Revenue], [Total Orders] )
 
-Revenue YoY % = DIVIDE ( [Revenue] - [Revenue Previous Year], [Revenue Previous Year] )
+Returned Orders =
+CALCULATE (
+    DISTINCTCOUNT ( 'Orders'[order_id] ),
+    'Orders'[status] = "Returned"
+)
 
-Discounted Revenue =
-CALCULATE ( [Revenue], sales_fact[discount_pct] > 0 )
+Cancelled Orders =
+CALCULATE (
+    DISTINCTCOUNT ( 'Orders'[order_id] ),
+    'Orders'[status] = "Cancelled"
+)
 
-Realized Units =
-CALCULATE ( SUM ( sales_fact[quantity] ), sales_fact[status] = "Completed" )
-
--- Create a marked Date table in Power BI:
--- Date = CALENDAR ( MIN ( sales_fact[order_date] ), MAX ( sales_fact[order_date] ) )
--- Add Year, Month, Month Number columns and sort Month by Month Number.
+-- Optional calculated column in Order Details for the shared SQL/Python bands:
+-- Discount Band =
+-- SWITCH (
+--     TRUE (),
+--     'Order Details'[discount_pct] < 0.05, "0-4.9%",
+--     'Order Details'[discount_pct] < 0.15, "5-14.9%",
+--     'Order Details'[discount_pct] < 0.25, "15-24.9%",
+--     "25%+"
+-- )
+--
+-- Optional calculated column to sort the discount labels in business order:
+-- Discount Band Sort =
+-- SWITCH (
+--     'Order Details'[Discount Band],
+--     "0-4.9%", 1,
+--     "5-14.9%", 2,
+--     "15-24.9%", 3,
+--     "25%+", 4
+-- )

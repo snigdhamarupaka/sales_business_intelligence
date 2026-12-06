@@ -1,3 +1,1 @@
-# Dashboard screenshots
-
-No Power BI Desktop was available to build or capture a completed dashboard in this environment. No placeholder screenshots are provided. See `..\dashboard_specification.md` for the reproducible four-page build specification.
+No dashboard screenshots are included because Power BI Desktop was unavailable. Build the report using `../dashboard_guide.md`, then place genuine screenshots in this folder if desired.

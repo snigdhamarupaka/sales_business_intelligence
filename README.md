@@ -1,114 +1,78 @@
-# Northstar Retail | Sales Business Intelligence
+# Northstar Retail Sales Analysis
 
-An original, end-to-end analytics portfolio project for a fictional omnichannel retailer. It includes a reproducible synthetic dataset, Python validation/EDA, MySQL 8 analysis, Power BI DAX and implementation specs, Tableau build guidance, and evidence-based business insights.
-
-> **Scope note:** The Python pipeline and notebooks were executed successfully. Power BI Desktop, Tableau Desktop and MySQL are unavailable in the authoring environment, so SQL has not been run against a MySQL server and this repository does **not** claim to contain a built `.pbix`, `.twb/.twbx`, or dashboard screenshots. It includes the MySQL schema/query source, DAX measures and exact dashboard build specifications instead.
+A beginner-to-intermediate portfolio project demonstrating practical sales analysis with Python, MySQL, and a manually built Power BI dashboard.
 
 ## Business problem
 
-Retail leadership needs a consistent view of realized sales, margin, customer repeat behavior, category performance and regional profitability. The project demonstrates a full, reproducible workflow for producing those answers and clearly separates completed orders from returned/cancelled orders.
+Retail teams need a consistent view of revenue, profit, products, regions, customer segments, and discounts. This project uses connected order and product data to answer those questions and explain the results in business terms.
 
-## Objectives
+## Dataset
 
-- Build a relational MySQL schema for connected retail dimensions and transactions.
-- Generate a sizable dataset with seasonality, segments, multiple channels, discounts, returns and cancellations.
-- Validate keys/types, engineer sale and profit features, and make one shared BI fact export.
-- Analyze monthly/yearly performance, customers, products, discount bands and regions in SQL/Python.
-- Translate calculated results into recommendations and a four-page Power BI / four-dashboard Tableau specification.
+All records are **synthetic** and were generated for this portfolio project; no real customer data or external dataset is used. Six CSVs in `dataset/raw/` represent regions, categories, customers, products, orders, and order details. The original reproducible generator is preserved in `archive/generator/`.
 
-## Dataset and assumptions
+The source covers 500 fictional customers, 50 products, 9,000 orders, and 12,665 order-detail rows from 2021 through 2025. See [the data dictionary](dataset/data_dictionary.md) for all columns and relationships.
 
-**All records are original synthetic data**, created locally by `src\generate_dataset.py` using a fixed seed (`20261206`). No real customer information or third-party dataset is used. It generates 500 fictional customers, 50 products in five categories, five US regions, 9,000 orders spanning 2021–2025, and typically 12,000+ order-detail lines. A long-tailed customer order propensity provides occasional, repeat and frequent buyers. Order statuses, discounts, customer segments, channel, seasonality and deliberately declining products are represented.
+## Project workflow
 
-The six normalized tables are `regions`, `categories`, `customers`, `products`, `orders`, and `order_details`. `sql\schema.sql` defines primary/foreign keys and checks. `dataset\raw` contains source CSVs; `dataset\processed\sales_fact.csv` is the flattened order-detail BI extract, with the dimension CSVs alongside it.
+1. Review the source tables and their quality in `python/data_cleaning.ipynb`.
+2. Join the tables, calculate sales measures, and export `dataset/cleaned_sales.csv`.
+3. Explore sales patterns and create charts in `python/exploratory_data_analysis.ipynb`.
+4. Load the raw tables into MySQL and run `sql/schema.sql` followed by `sql/sales_analysis.sql`.
+5. Build the single-page Power BI dashboard manually using [the dashboard guide](powerbi/dashboard_guide.md).
+6. Review evidence-based findings in [the business insights report](reports/business_insights.md).
 
-```mermaid
-erDiagram
-  REGIONS ||--o{ CUSTOMERS : serves
-  CATEGORIES ||--o{ PRODUCTS : groups
-  CUSTOMERS ||--o{ ORDERS : places
-  ORDERS ||--|{ ORDER_DETAILS : contains
-  PRODUCTS ||--o{ ORDER_DETAILS : appears_on
-```
+## Data cleaning and KPI definitions
 
-**KPI contract**
+The cleaning notebook checks dimensions, types, missing values, duplicate rows and keys, valid statuses, quantities, and discount bounds. It converts date and numeric columns, joins the relational tables, and exports one row per order detail. The included raw data has no missing values or duplicate rows; the notebook reports those results rather than claiming any were removed.
 
-- `gross_revenue = quantity × unit_price`
-- `net_revenue = quantity × unit_price × (1 − discount_pct)`
-- `profit = quantity × (unit_price × (1 − discount_pct) − unit_cost)`
-- Realized Revenue/Profit/AOV include `Completed` orders only. Returned and Cancelled are tracked as separate operational counts.
-- `AOV = realized revenue / distinct completed orders`; margin is realized profit / realized revenue.
-- Profit excludes overhead, shipping, tax and return recovery; returns are status-level (not partial refund line items).
-- Discounts are stored as decimal fractions (for example 0.15 = 15%); all monetary values are USD.
+- Gross revenue = quantity × unit price
+- Net revenue = quantity × unit price × (1 − discount)
+- Profit = quantity × (unit price × (1 − discount) − unit cost)
+- Realized revenue and profit include only `Completed` orders.
+- Profit margin = realized profit ÷ realized revenue.
+- Average order value = realized revenue ÷ distinct completed orders.
 
-## Technology
+Discounts are fractions (for example, `0.15` means 15%). The shared analysis bands are `[0, 0.05)`, `[0.05, 0.15)`, `[0.15, 0.25)`, and `[0.25, 1]`. Returns and cancellations are counted separately, not treated as partial refunds.
 
-MySQL 8.0, Python 3, Pandas, NumPy, Matplotlib, Seaborn, Jupyter, Power BI DAX, Tableau, Git.
+## SQL analysis
 
-## Repository map
+`sql/schema.sql` creates the MySQL 8 tables, keys, constraints, and a line-level sales view. `sql/sales_analysis.sql` contains 18 commented business queries using joins, aggregation, filters, subqueries, CTEs, and window functions. MySQL was not available in the authoring environment, so these scripts are provided but have not been executed against a server.
 
-```text
-dataset/raw/                 Deterministic generated source tables
-dataset/processed/            Clean BI fact, dimension exports, KPI JSON
-src/generate_dataset.py       Synthetic data generator
-src/analysis.py               Validation, feature engineering, metrics, charts/report
-src/build_notebooks.py        Rebuilds checked-in Jupyter notebooks
-python/                       Data cleaning, EDA and business insights notebooks
-sql/schema.sql                MySQL relational schema
-sql/data_cleaning.sql         Data-quality checks and realized sales view
-sql/*_analysis.sql            Sales, customer and advanced analytics
-powerbi/measures.dax          Shared KPI definitions
-powerbi/dashboard_specification.md
-tableau/workbook_specification.md
-reports/business_insights.md  Evidence-backed results (generated by pipeline)
-reports/charts/               Python EDA visualizations (generated by pipeline)
-```
+## Exploratory analysis
 
-## Run Python pipeline
+The EDA notebook uses Pandas, NumPy, Matplotlib, and Seaborn for summary statistics, sales trends, category and regional performance, products, segments, discounts, and numeric correlations. Each chart is accompanied by a result calculated from the included data.
 
-From the project directory:
+## Dashboard status
 
-```powershell
-python -m pip install -r requirements.txt
-python .\src\generate_dataset.py
-python -m src.analysis
-python .\src\build_notebooks.py
-python -m unittest discover -s tests -v
-jupyter nbconvert --execute --to notebook --inplace .\python\data_cleaning.ipynb
-jupyter nbconvert --execute --to notebook --inplace .\python\exploratory_data_analysis.ipynb
-jupyter nbconvert --execute --to notebook --inplace .\python\business_insights.ipynb
-```
-
-The generator is deterministic and safe to rerun. The analysis pipeline validates duplicate primary keys, missing measures, discount bounds, foreign keys and join row counts; invalid data raises an error instead of being silently dropped. Outliers are reported, not automatically removed.
-
-## MySQL 8 setup and SQL
-
-1. Start MySQL 8 and run `sql\schema.sql`.
-2. Import CSVs in this dependency order using MySQL Workbench's table import wizard: regions, categories, customers, products, orders, order_details. Map CSV headers to matching columns and retain ISO dates / decimal fractions.
-3. Run `sql\data_cleaning.sql` to audit facts and create `v_sales_lines`.
-4. Run `sql\sales_analysis.sql`, `sql\customer_analysis.sql`, and `sql\advanced_analytics.sql`.
-
-The SQL demonstrates INNER/LEFT/multi-table joins, GROUP BY/HAVING, subqueries, CTEs, `RANK`/`DENSE_RANK`/`ROW_NUMBER`, running totals, MoM/YoY trends, segmentation, regional profitability and discount-margin analysis. CSV import uses the local database client and requires no hard-coded machine path.
-
-## Python notebooks
-
-- `python\data_cleaning.ipynb`: missing/duplicate checks, type handling, referential integrity, feature engineering and IQR outlier diagnostics.
-- `python\exploratory_data_analysis.ipynb`: revenue/profit distributions, monthly and regional trends, customer behavior, discount margins, category analysis and correlation.
-- `python\business_insights.ipynb`: calculates KPI/category/region/segment/discount/product evidence and recommendations from the same fact source.
-
-## Power BI and Tableau
-
-The project intentionally does not commit fake screenshots or binaries made without their native software. Use the same `dataset\processed\sales_fact.csv` for either BI tool.
-
-- Power BI: import the fact and dimensions, define the marked Date table and relationships, and use `powerbi\measures.dax`. The four-page layouts, slicers, drill-through and chart guidance are in `powerbi\dashboard_specification.md`.
-- Tableau: connect to the same fact CSV and use the exact calculations and four dashboard definitions in `tableau\workbook_specification.md`.
-
-The target pages are Executive Overview, Sales Analysis, Customer Analysis, Regional Analysis (Power BI); Tableau's sheets cover Executive Sales, Regional Performance, Product Profitability and Customer Segmentation.
+The DAX measures and step-by-step single-page dashboard instructions are included. **The dashboard itself is pending manual creation in Power BI Desktop.** Power BI Desktop was unavailable; this repository does not include a fabricated `.pbix` or screenshots.
 
 ## Findings and recommendations
 
-`reports\business_insights.md` is produced from actual generated rows by `python -m src.analysis`; it contains KPI totals, category/region/segment comparisons, peak month, discount bands, product year-over-year movement, caveats and actions. Regenerate it after changing the synthetic seed or generator. The report is intentionally not populated with guessed results.
+The data shows $2,712,470.16 in completed-order revenue, $1,216,697.16 in profit, 8,354 completed orders, a 44.9% profit margin, and a $324.69 average order value. Fitness has the highest category revenue, North has the highest regional profit, and Consumer has the highest segment revenue. Higher discount bands have lower weighted margins in this synthetic dataset. Full results, caveats, and recommendations are in [reports/business_insights.md](reports/business_insights.md).
 
-## Reproducibility and license
+These are descriptive results from generated data, not evidence about a real retailer or proof that discounts caused a change in profit.
 
-Dataset generation is seeded. The code and synthetic dataset are provided under the MIT License in `LICENSE`. Results are illustrative and must not be presented as real-market findings.
+## Archived work
+
+The original dataset generator, previous automated pipeline, extra SQL, old processed exports, Tableau specification, earlier Power BI specification, and test harness are retained under `archive/` for reference. They are not required for the main workflow.
+
+## Technologies
+
+Python 3, Jupyter, Pandas, NumPy, Matplotlib, Seaborn, MySQL 8, Power BI Desktop, and DAX.
+
+## Run the project
+
+From the repository root in PowerShell:
+
+```powershell
+python -m pip install -r requirements.txt
+jupyter notebook
+```
+
+Run `python/data_cleaning.ipynb` first to create `dataset/cleaned_sales.csv`, then run `python/exploratory_data_analysis.ipynb`.
+
+For MySQL, run `sql/schema.sql` in MySQL 8, then import the six `dataset/raw/` CSV files in this order using MySQL Workbench's table import wizard: regions, categories, customers, products, orders, and order_details. Match the CSV headers to the schema columns. Then run `sql/sales_analysis.sql`. The SQL has not been server-tested in this environment.
+
+## Limitations
+
+The records are synthetic and reflect assumptions built into the generator. Profit excludes overhead, shipping, taxes, and return recovery. Returns and cancellations are order-level statuses. Power BI and MySQL execution remain manual validation steps.

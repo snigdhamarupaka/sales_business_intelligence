@@ -1,4 +1,4 @@
-# Power BI Implementation Specification
+﻿# Power BI Implementation Specification
 
 The Power BI Desktop executable is not installed in the authoring environment, so no `.pbix` or purported completed-dashboard screenshots are included. Import `dataset\processed\*.csv` after running `python -m src.analysis`; use the one-row-per-order-detail `sales_fact.csv` and dimensions below.
 
